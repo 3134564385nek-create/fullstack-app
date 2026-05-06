@@ -1,0 +1,88 @@
+# Build and IDE
+/target/
+/build/
+/.gradle/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+log.txt
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+
+# Node (if frontend uses Node)
+node_modules/
+pm-debug.log
+package-lock.json
+yarn.lock
+
+# Maven
+*.class
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache/
+
+# Gradle
+.gradle
+gradle-app.setting
+
+# Build
+build/
+.build/
+dist/
+
+# Misc
+*.orig
+.vscode/
+.vscode/settings.json
+.history/
+
+# Backend C++
+build/
+dist/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.exe
